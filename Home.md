@@ -1,2 +1,3 @@
 Welcome to the CantStop wiki!
-![Diagrama de clases Cant Stop](https://github.com/user-attachments/assets/df74fdc6-a9b8-49e7-9568-7a52fc6d1ae7)
+
+![CantStop Diagrama de clases](https://github.com/user-attachments/assets/05c66107-9cbb-4a35-9185-35c08b933dc9)
